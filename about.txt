@@ -1,0 +1,3 @@
+NAME: B.Saadhwika
+COURSE: BSC-DATA SCIENCE
+I learnt how to create a repository in GitHub and GitHub is a container which is used to store porjects online by using repositories(directories).
